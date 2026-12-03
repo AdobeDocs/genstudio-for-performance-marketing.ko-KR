@@ -2,9 +2,9 @@
 title: 광고 이름 생성
 description: 지원되는 활성화 플랫폼으로 광고를 보내기 전에 이름 지정 템플릿을 구성하고, 일관된 광고 이름을 생성하고, 이름을 검토하거나 사용자 지정하는 방법을 알아봅니다.
 role: User
-source-git-commit: 888a9509ed1c3705f67fbf541b38a49b7890ac7d
+source-git-commit: ebcabe360365478cdfcd52497049c2678c531810
 workflow-type: tm+mt
-source-wordcount: '1746'
+source-wordcount: '1872'
 ht-degree: 1%
 ---
 
@@ -40,6 +40,10 @@ ht-degree: 1%
 
    템플릿이 이미 있는 경우 **[!UICONTROL 광고 이름 템플릿]**&#x200B;을 연 다음 **[!UICONTROL 템플릿 만들기]**&#x200B;를 선택하십시오.
 
+   설정에서 **[!UICONTROL 설정]**&#x200B;이(가) **[!UICONTROL 광고 이름 템플릿]** 옆에 표시됩니다.
+
+   설정 단추가 있는 설정의 ![광고 이름 템플릿 영역입니다.](images/ad-naming-01-settings.png)
+
 1. **[!UICONTROL 파일 업로드]** 대화 상자에서 **[!UICONTROL 파일 선택]**&#x200B;을 선택합니다.
 1. Excel 파일을 선택합니다.
 
@@ -48,6 +52,10 @@ ht-degree: 1%
 1. 필드, 허용된 값 및 **[!UICONTROL 광고 이름 미리 보기]**&#x200B;를 검토합니다.
 
    미리보기는 특정 광고의 세부 정보가 아니라 샘플 값을 사용합니다.
+
+   편집기에는 추출된 템플릿의 미리 보기, 구분 기호, 정렬된 필드, 규칙 및 플랫폼 선택기가 표시됩니다.
+
+   ![광고 이름 미리 보기, 밑줄 구분 기호, 12개의 순서가 지정된 필드, 템플릿 규칙, 기본 설정 플랫폼, 저장 및 취소 컨트롤을 사용하여 이름 지정 템플릿 편집기를 만듭니다.](images/ad-naming-04-template-editor.png)
 
 1. **[!UICONTROL 저장]**&#x200B;을 선택합니다.
 
@@ -80,6 +88,8 @@ ht-degree: 1%
 1. 해당 필드 값을 선택하거나 형식을 지정하는 데 필요한 **[!UICONTROL 필드 규칙]**&#x200B;을(를) 입력하십시오.
 
    `creativeVersion` 자유 텍스트 필드에 다음 예제 규칙을 입력합니다. `Use the experience name as a starting value, with spaces removed.`
+
+   ![유형이 자유 텍스트로 설정되어 있고, 이름이 creativeVersion으로 설정되어 있고, 공백이 제거된 경험 이름을 사용하는 예제 규칙과 저장 단추가 있는 필드 대화 상자를 편집합니다.](images/ad-naming-06-free-text-field.png)
 
 1. 필드 대화 상자에서 **[!UICONTROL 저장]**&#x200B;을 선택합니다.
 
@@ -138,6 +148,10 @@ ht-degree: 1%
    결과를 검토하기 전에 **[!UICONTROL 광고 이름 생성]**&#x200B;이 완료될 때까지 기다리십시오.
 
 1. **[!UICONTROL 광고 이름]** 열을 검토하십시오.
+
+   이 예제에서는 **[!UICONTROL 광고 이름 생성]**, **[!UICONTROL 활성화 준비 완료]**&#x200B;로 표시된 행 및 **[!UICONTROL 플랫폼으로 전송]**&#x200B;을(를) 보여 줍니다. 표시된 광고 이름이 잘립니다.
+
+   ![4개의 Meta 이미지 광고가 있는 활성화 테이블에서 광고 이름을 활성화하고 생성하고 플랫폼 컨트롤로 전송할 준비가 되었습니다.](images/ad-naming-11-ready-to-activate.png)
 
 생성은 [사용자 지정 이름 재정의](#use-a-custom-ad-name)가 있는 광고를 제외하고 템플릿이 할당된 플랫폼의 모든 광고에 적용됩니다. 테이블을 열 때 이름이 자동으로 생성되지 않습니다.
 
